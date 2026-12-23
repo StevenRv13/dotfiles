@@ -206,7 +206,7 @@ Definidas en [`hypr/config/keybinds.lua`](hypr/config/keybinds.lua). `Super` = t
 |---|---|
 | `Super + Enter` | Terminal (Kitty) |
 | `Super + B` | Brave |
-| `Super + E` | Gestor de archivos (Nautilus) |
+| `Super + E` | Gestor de archivos (Rusty Files) |
 
 #### Panel / Serpantinum
 
